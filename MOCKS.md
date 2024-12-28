@@ -1,1 +1,1 @@
-[All Links Screen](https://excalidraw.com/#json=Nx_jqCjaDaum3jc7vUBvk,O_zjGdVOVZsLLVLZ6O3Y4A)
+[All Links Screen](https://excalidraw.com/#json=b6aSzGj7ihDn7NvuMhkz0,HJjc6Ve5FnldSrtBt3W-sA)
