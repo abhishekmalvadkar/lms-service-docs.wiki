@@ -7,3 +7,5 @@
 [Add Link Screen](https://excalidraw.com/#json=eAEVklcMxSEVpYWBzsSoV,TQMjTFXXt8r4vt_x4-uwDQ)
 
 [Edit Tag Screen](https://excalidraw.com/#json=tdBbNGC5HvXdA4In6bvPM,EzZbAAY3PDNiFAtLhlHpBw)
+
+[Edit Links Screen](https://excalidraw.com/#json=x8ckfCsjjPW8LYkBa_cK7,t6dW_MgzaOFPSAD0K7WwNQ)
